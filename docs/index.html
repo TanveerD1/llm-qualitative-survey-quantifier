@@ -109,6 +109,64 @@
     }
     .viewer-bar a { color: var(--accent); text-decoration: none; font-weight: 600; }
     iframe { width: 100%; height: 680px; border: 0; display: block; background: #fff; }
+    .guide-box {
+      margin-top: 16px;
+      background: #0f172a;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 18px 20px;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.28);
+    }
+    .guide-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .guide-title {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: #f8fafc;
+      letter-spacing: -0.01em;
+    }
+    .guide-tag {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      background: rgba(244,114,182,0.12);
+      border: 1px solid rgba(244,114,182,0.35);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .guide-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+    }
+    .guide-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+    }
+    .guide-item h3 {
+      margin: 0 0 6px;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+    }
+    .guide-item p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: #e2e8f0;
+      line-height: 1.5;
+    }
     .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
     .chip {
       font-size: 0.82rem;
@@ -184,6 +242,27 @@
       <iframe id="chartFrame" src="theme_distribution_sentiment.html" title="Qualitative Survey Quantifier interactive chart" loading="lazy"></iframe>
     </section>
 
+    <section class="guide-box" aria-live="polite" aria-label="Plain-English Chart Guide">
+      <div class="guide-head">
+        <span class="guide-title">What This Chart Shows &amp; What To Do</span>
+        <span class="guide-tag" id="guideTabLabel">Theme Distribution Sentiment</span>
+      </div>
+      <div class="guide-grid">
+        <div class="guide-item">
+          <h3>What It Measures</h3>
+          <p id="guideMeasures"></p>
+        </div>
+        <div class="guide-item">
+          <h3>Good vs. Bad Signal</h3>
+          <p id="guideSignal"></p>
+        </div>
+        <div class="guide-item">
+          <h3>Decision Rule</h3>
+          <p id="guideRule"></p>
+        </div>
+      </div>
+    </section>
+
     <div class="chips">
       <a class="chip" href="theme_distribution_sentiment.html" target="_blank" rel="noopener">Theme Distribution Sentiment ↗</a>
       <a class="chip" href="validation_confusion_matrix.html" target="_blank" rel="noopener">Validation Confusion Matrix ↗</a>
@@ -196,11 +275,40 @@
   </div>
 
   <script>
+    const chartGuides = {
+      'theme_distribution_sentiment.html': {
+        measures: 'Counts how many of the 3,000 open-ended survey responses fall into each of 6 business themes, alongside each theme\'s average emotional tone (-1 to +1) and NPS score.',
+        signal: 'Teal bars signal positive growth drivers (Feature Value: 566 responses, +0.69 sentiment, 8.2 NPS). Long burnt-orange bars signal high-pain barriers—especially Hidden Fee Anxiety (736, 24.5%, -0.73), Onboarding Confusion (565, 18.8%, -0.72), Trust Deficit (-0.75), and Support Delay (lowest NPS at 2.4).',
+        rule: 'Fix the longest burnt-orange bar first (Hidden Fee Anxiety) with upfront pricing transparency, streamline setup for Onboarding Confusion, escalate SLAs for Support Delay, and highlight Feature Value in retention campaigns.'
+      },
+      'validation_confusion_matrix.html': {
+        measures: 'Compares the automated topic coder\'s guess (horizontal axis) against the true human-coded theme (vertical axis) on a 300-row quality-check sample.',
+        signal: 'Dark blue squares along the top-left to bottom-right diagonal mean strong agreement—4 themes hit 100% exact match. Off-diagonal light-blue squares flag mix-ups (11 Onboarding rows coded as Hidden Fees; Trust Deficit at 57% recall, drifting into Onboarding and Feature Value).',
+        rule: 'Green-light automated reporting only when Cohen\'s Kappa stays above 0.80 (here: 0.872, Almost Perfect). Add a quick human spot-check—or richer embeddings—for Trust Deficit before quoting that smaller theme alone to executives or regulators.'
+      }
+    };
+
     const tabs = document.querySelectorAll('.tab');
     const frame = document.getElementById('chartFrame');
     const titleEl = document.getElementById('viewerTitle');
     const linkEl = document.getElementById('viewerLink');
     const fullBtn = document.getElementById('openFullBtn');
+    const guideTabLabel = document.getElementById('guideTabLabel');
+    const guideMeasures = document.getElementById('guideMeasures');
+    const guideSignal = document.getElementById('guideSignal');
+    const guideRule = document.getElementById('guideRule');
+
+    function updateGuide(src, label) {
+      const g = chartGuides[src];
+      if (!g) return;
+      guideTabLabel.textContent = label;
+      guideMeasures.textContent = g.measures;
+      guideSignal.textContent = g.signal;
+      guideRule.textContent = g.rule;
+    }
+
+    updateGuide('theme_distribution_sentiment.html', 'Theme Distribution Sentiment');
+
     tabs.forEach(btn => {
       btn.addEventListener('click', () => {
         tabs.forEach(b => b.classList.remove('active'));
@@ -211,6 +319,7 @@
         titleEl.innerHTML = 'Active View: <strong>' + label + '</strong>';
         linkEl.href = src;
         fullBtn.href = src;
+        updateGuide(src, label);
       });
     });
   </script>
