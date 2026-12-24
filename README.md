@@ -64,6 +64,19 @@ flowchart LR
 
 ---
 
+## Data Provenance, Assumptions & Limitations
+
+- **Data Provenance:** All reported metrics, theme shares, sentiment scores, and confusion matrices are generated from a deterministic synthetic corpus (`data/generate_synthetic_data.py`, `seed=42`; 3,000 simulated open-ended UX/M&E verbatims plus a 300-row simulated human-coded benchmark)—**not** real customer transcripts or field-interview data.
+- **Key Statistical Assumptions:**
+  - **Bag-of-Words Representation Limits:** The lightweight CPU default (`TF-IDF` 1–2 grams + `NMF` + lexicon sentiment) captures surface keyword co-occurrence but misses sarcasm, complex negation, idiom, multilingual code-switching (e.g., Sheng/Swahili–English mixes), and nuanced emotional framing unless paired with dense embeddings (`sentence-transformers`) or vetted LLM classification hooks.
+  - **Single-Label Assignment vs. Multi-Label Verbatims:** Assigning each response to a single dominant canonical theme understates co-occurring barriers when respondents describe multiple pain points in one comment; multi-label thresholding should be used in real feedback pipelines.
+  - **Validation Sample & Coder Drift:** Cohen's κ depends strongly on the size, class balance, and sampling representativeness of the validation benchmark (`N=300`), as well as inter-coder consistency. Human coder rubric drift or rare-class underrepresentation can over- or understate true production reliability.
+- **Before Production Deployment:**
+  - Build a stratified, double-coded human gold standard from real domain verbatims (including code-switched and ambiguous edge cases), compute per-theme precision/recall alongside Cohen's κ with confidence intervals, and re-audit periodically as product vocabulary evolves.
+  - Ensure anonymization/PII scrubbing and research-ethics/data-privacy sign-off before sending any open-ended respondent text to external embedding or LLM APIs.
+
+---
+
 ## Quickstart Commands
 
 ```powershell
