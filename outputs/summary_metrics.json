@@ -1,0 +1,109 @@
+{
+  "total_responses_coded": 3000,
+  "validation_sample_size": 300,
+  "embedding_backend": "tfidf_nmf_cpu_fastpath (sentence-transformers optional hook skipped)",
+  "svd_6_component_variance_pct": 21.45,
+  "inter_rater_reliability": {
+    "cohens_kappa": 0.8718,
+    "exact_agreement_accuracy": 0.8933,
+    "landis_koch_band": "Almost Perfect"
+  },
+  "theme_summary": {
+    "Hidden Fee Anxiety": {
+      "count": 736,
+      "share_pct": 24.53,
+      "mean_sentiment": -0.731,
+      "mean_nps": 4.51,
+      "top_keywords": [
+        "fees",
+        "pricing",
+        "surprise",
+        "charges",
+        "cancel",
+        "upfront",
+        "experience",
+        "hurt"
+      ]
+    },
+    "Onboarding Confusion": {
+      "count": 565,
+      "share_pct": 18.83,
+      "mean_sentiment": -0.722,
+      "mean_nps": 4.2,
+      "top_keywords": [
+        "setup",
+        "using",
+        "platform",
+        "tried",
+        "guidance",
+        "briefly",
+        "noticed",
+        "step"
+      ]
+    },
+    "Trust Deficit": {
+      "count": 273,
+      "share_pct": 9.1,
+      "mean_sentiment": -0.755,
+      "mean_nps": 3.57,
+      "top_keywords": [
+        "fully",
+        "data",
+        "privacy",
+        "transparency",
+        "help",
+        "hard",
+        "right",
+        "security"
+      ]
+    },
+    "Network Latency": {
+      "count": 437,
+      "share_pct": 14.57,
+      "mean_sentiment": -0.552,
+      "mean_nps": 3.45,
+      "top_keywords": [
+        "mobile",
+        "field",
+        "disruptive",
+        "slow",
+        "optimize",
+        "low",
+        "bandwidth",
+        "caching"
+      ]
+    },
+    "Feature Value": {
+      "count": 566,
+      "share_pct": 18.87,
+      "mean_sentiment": 0.686,
+      "mean_nps": 8.17,
+      "top_keywords": [
+        "team",
+        "reports",
+        "savings",
+        "expanding",
+        "happily",
+        "recommend",
+        "product",
+        "great"
+      ]
+    },
+    "Support Delay": {
+      "count": 423,
+      "share_pct": 14.1,
+      "mean_sentiment": -0.578,
+      "mean_nps": 2.39,
+      "top_keywords": [
+        "ticket",
+        "support",
+        "times",
+        "improve",
+        "slas",
+        "disappointing",
+        "follow",
+        "urgent"
+      ]
+    }
+  }
+}

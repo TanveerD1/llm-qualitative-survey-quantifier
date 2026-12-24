@@ -1,0 +1,301 @@
+response_id,response_text,human_coded_theme
+TXT_00820,"During my first week, I could not figure out which button submits the profile form during initial setup; needs simpler step-by-step guidance.",Onboarding Confusion
+TXT_02336,"Overall, pages took forever to load during peak hours causing failed uploads and dropped sessions; needs faster caching.",Network Latency
+TXT_01579,"When I tried using the platform, customer support took three days to reply to my ticket and never resolved the issue; urgent issues need faster follow-up.",Support Delay
+TXT_02000,data privacy concerns and skepticism about reliability keep me from adopting fully; still cautious.,Trust Deficit
+TXT_00558,"When I tried using the platform, I do not fully trust sharing my national ID and personal data with the app yet; better security transparency would help.",Trust Deficit
+TXT_01025,"Overall, constant loading spinners and connection timeout errors broke my workflow on mobile; needs faster caching.",Network Latency
+TXT_01789,"Overall, the automated savings dashboard and weekly insights are super helpful and saved me time; would happily recommend it.",Feature Value
+TXT_02467,"When I tried using the platform, excellent core functionality that helped our team finish reports faster with better accuracy; keep expanding this.",Feature Value
+TXT_01463,"From our field visit, I stopped midway because I could not tell what total fees or interest penalties would apply; very frustrating experience.",Hidden Fee Anxiety
+TXT_01796,"Overall, first-time navigation felt overwhelming with too many tabs and missing setup guidance; almost gave up early.",Onboarding Confusion
+TXT_00830,"When I tried using the platform, new users struggle with the cluttered onboarding checklist and vague step prompts; needs simpler step-by-step guidance.",Onboarding Confusion
+TXT_00708,"From our field visit, excellent core functionality that helped our team finish reports faster with better accuracy; keep expanding this.",Feature Value
+TXT_01333,"From our field visit, without stronger credibility signals and fraud protection I fear misusing my savings; still cautious.",Trust Deficit
+TXT_00667,"When I tried using the platform, the automated savings dashboard and weekly insights are super helpful and saved me time; would happily recommend it.",Feature Value
+TXT_01494,"To be direct, really love the practical analytics tools because they deliver clear everyday value; great job by the product team.",Feature Value
+TXT_01077,"During my first week, people in our community worry about scams privacy leaks and whether their deposits are safe; still cautious.",Trust Deficit
+TXT_01572,pages took forever to load during peak hours causing failed uploads and dropped sessions; please optimize for low bandwidth.,Network Latency
+TXT_01804,"To be direct, the mobile app froze repeatedly on slow 3G connections and timed out before saving; also briefly noticed hidden issues — very disruptive in the field.",Network Latency
+TXT_02358,"When I tried using the platform, I do not fully trust sharing my national ID and personal data with the app yet; better security transparency would help.",Trust Deficit
+TXT_01436,"Overall, customer support took three days to reply to my ticket and never resolved the issue; urgent issues need faster follow-up.",Support Delay
+TXT_01560,"To be direct, reaching a human agent on the helpline was painful with endless wait times and canned replies; urgent issues need faster follow-up.",Support Delay
+TXT_01481,"When I tried using the platform, security assurances were weak so I hesitated to verify my identity or link my account; still cautious.",Trust Deficit
+TXT_02371,"To be direct, security assurances were weak so I hesitated to verify my identity or link my account; better security transparency would help.",Trust Deficit
+TXT_02147,I stopped midway because I could not tell what total fees or interest penalties would apply; please show full fees upfront.,Hidden Fee Anxiety
+TXT_01230,"To be direct, the pricing breakdown was unclear and unexpected service fees made me hesitate before confirming; it made me cancel.",Hidden Fee Anxiety
+TXT_02577,"During my first week, pages took forever to load during peak hours causing failed uploads and dropped sessions; also briefly noticed trust issues — please optimize for low bandwidth.",Network Latency
+TXT_01403,"During my first week, reaching a human agent on the helpline was painful with endless wait times and canned replies; please improve ticket SLAs.",Support Delay
+TXT_00176,"From our field visit, I stopped midway because I could not tell what total fees or interest penalties would apply; please show full fees upfront.",Hidden Fee Anxiety
+TXT_00440,"From our field visit, constant loading spinners and connection timeout errors broke my workflow on mobile; please optimize for low bandwidth.",Network Latency
+TXT_01292,"To be direct, the mobile app froze repeatedly on slow 3G connections and timed out before saving; please optimize for low bandwidth.",Network Latency
+TXT_02107,really love the practical analytics tools because they deliver clear everyday value; keep expanding this.,Feature Value
+TXT_02273,"Overall, really love the practical analytics tools because they deliver clear everyday value; keep expanding this.",Feature Value
+TXT_00147,"To be direct, the onboarding tutorial was confusing and I got lost trying to complete account setup steps; almost gave up early.",Onboarding Confusion
+TXT_00401,"Overall, first-time navigation felt overwhelming with too many tabs and missing setup guidance; please streamline setup.",Onboarding Confusion
+TXT_01705,"Honestly, security assurances were weak so I hesitated to verify my identity or link my account; still cautious.",Trust Deficit
+TXT_02507,"Honestly, customer support took three days to reply to my ticket and never resolved the issue; please improve ticket SLAs.",Support Delay
+TXT_00471,"When I tried using the platform, too many verification screens and unclear instructions made registration frustrating; almost gave up early.",Onboarding Confusion
+TXT_02292,"When I tried using the platform, the summary reports are intuitive useful and definitely worth continuing to use; would happily recommend it.",Feature Value
+TXT_00609,"When I tried using the platform, the smart alerts and progress trackers made managing goals effortless and rewarding; would happily recommend it.",Feature Value
+TXT_02935,"When I tried using the platform, the mobile app froze repeatedly on slow 3G connections and timed out before saving; needs faster caching.",Network Latency
+TXT_01964,"To be direct, I stopped midway because I could not tell what total fees or interest penalties would apply; it made me cancel.",Hidden Fee Anxiety
+TXT_02688,"When I tried using the platform, pages took forever to load during peak hours causing failed uploads and dropped sessions; needs faster caching.",Network Latency
+TXT_00249,"When I tried using the platform, the onboarding tutorial was confusing and I got lost trying to complete account setup steps; please streamline setup.",Onboarding Confusion
+TXT_01698,"Overall, the automated savings dashboard and weekly insights are super helpful and saved me time; keep expanding this.",Feature Value
+TXT_02114,constant loading spinners and connection timeout errors broke my workflow on mobile; please optimize for low bandwidth.,Network Latency
+TXT_02027,"From our field visit, the summary reports are intuitive useful and definitely worth continuing to use; keep expanding this.",Feature Value
+TXT_01048,"Honestly, the smart alerts and progress trackers made managing goals effortless and rewarding; keep expanding this.",Feature Value
+TXT_02193,"Honestly, the automated savings dashboard and weekly insights are super helpful and saved me time; great job by the product team.",Feature Value
+TXT_02072,"Overall, without stronger credibility signals and fraud protection I fear misusing my savings; better security transparency would help.",Trust Deficit
+TXT_00827,"When I tried using the platform, pages took forever to load during peak hours causing failed uploads and dropped sessions; very disruptive in the field.",Network Latency
+TXT_02873,"Honestly, the pricing breakdown was unclear and unexpected service fees made me hesitate before confirming; it made me cancel.",Hidden Fee Anxiety
+TXT_02065,"When I tried using the platform, security assurances were weak so I hesitated to verify my identity or link my account; better security transparency would help.",Trust Deficit
+TXT_01668,"From our field visit, new users struggle with the cluttered onboarding checklist and vague step prompts; please streamline setup.",Onboarding Confusion
+TXT_00590,"When I tried using the platform, I stopped midway because I could not tell what total fees or interest penalties would apply; please show full fees upfront.",Hidden Fee Anxiety
+TXT_02457,"From our field visit, constant loading spinners and connection timeout errors broke my workflow on mobile; please optimize for low bandwidth.",Network Latency
+TXT_00750,"To be direct, really love the practical analytics tools because they deliver clear everyday value; keep expanding this.",Feature Value
+TXT_00237,I do not fully trust sharing my national ID and personal data with the app yet; hard to recommend right now.,Trust Deficit
+TXT_01474,"During my first week, I do not fully trust sharing my national ID and personal data with the app yet; also briefly noticed feature issues — hard to recommend right now.",Trust Deficit
+TXT_01881,"Honestly, data privacy concerns and skepticism about reliability keep me from adopting fully; also briefly noticed feature issues — hard to recommend right now.",Trust Deficit
+TXT_00462,"To be direct, I worried about hidden fees and surprise transaction charges deducted from my balance; also briefly noticed support issues — very frustrating experience.",Hidden Fee Anxiety
+TXT_01679,"During my first week, customer support took three days to reply to my ticket and never resolved the issue; please improve ticket SLAs.",Support Delay
+TXT_01649,"To be direct, reaching a human agent on the helpline was painful with endless wait times and canned replies; please improve ticket SLAs.",Support Delay
+TXT_00525,"When I tried using the platform, transparent pricing is missing and surprise wallet deductions hurt user confidence; please show full fees upfront.",Hidden Fee Anxiety
+TXT_01213,"Overall, poor connectivity and heavy screen buffering forced me to retry the same action four times; needs faster caching.",Network Latency
+TXT_00443,"Overall, the summary reports are intuitive useful and definitely worth continuing to use; also briefly noticed support issues — keep expanding this.",Feature Value
+TXT_01766,the pricing breakdown was unclear and unexpected service fees made me hesitate before confirming; it made me cancel.,Hidden Fee Anxiety
+TXT_01775,"Overall, poor connectivity and heavy screen buffering forced me to retry the same action four times; also briefly noticed trust issues — very disruptive in the field.",Network Latency
+TXT_01150,"Overall, customer support took three days to reply to my ticket and never resolved the issue; also briefly noticed trust issues — please improve ticket SLAs.",Support Delay
+TXT_00610,"When I tried using the platform, security assurances were weak so I hesitated to verify my identity or link my account; better security transparency would help.",Trust Deficit
+TXT_00672,pages took forever to load during peak hours causing failed uploads and dropped sessions; please optimize for low bandwidth.,Network Latency
+TXT_01652,"Honestly, I could not figure out which button submits the profile form during initial setup; needs simpler step-by-step guidance.",Onboarding Confusion
+TXT_01923,"To be direct, data privacy concerns and skepticism about reliability keep me from adopting fully; still cautious.",Trust Deficit
+TXT_01087,"Overall, excellent core functionality that helped our team finish reports faster with better accuracy; would happily recommend it.",Feature Value
+TXT_01085,"To be direct, my unresolved escalation sat in the support queue for a week without any status update; please improve ticket SLAs.",Support Delay
+TXT_02953,"Honestly, extra commission charges appeared at checkout without warning and felt like a trap; it made me cancel.",Hidden Fee Anxiety
+TXT_01998,"From our field visit, new users struggle with the cluttered onboarding checklist and vague step prompts; needs simpler step-by-step guidance.",Onboarding Confusion
+TXT_02515,too many verification screens and unclear instructions made registration frustrating; needs simpler step-by-step guidance.,Onboarding Confusion
+TXT_00606,"To be direct, excellent core functionality that helped our team finish reports faster with better accuracy; keep expanding this.",Feature Value
+TXT_02855,"Overall, really love the practical analytics tools because they deliver clear everyday value; great job by the product team.",Feature Value
+TXT_02704,"When I tried using the platform, the summary reports are intuitive useful and definitely worth continuing to use; would happily recommend it.",Feature Value
+TXT_02004,"Honestly, offline mode is unreliable and slow server latency disrupted our field survey submissions; needs faster caching.",Network Latency
+TXT_01135,"Overall, chat support dropped my complaint twice and delayed resolution far too long; also briefly noticed hidden issues — very disappointing.",Support Delay
+TXT_01530,"Honestly, too many verification screens and unclear instructions made registration frustrating; needs simpler step-by-step guidance.",Onboarding Confusion
+TXT_02645,"Honestly, new users struggle with the cluttered onboarding checklist and vague step prompts; needs simpler step-by-step guidance.",Onboarding Confusion
+TXT_00866,"To be direct, my unresolved escalation sat in the support queue for a week without any status update; very disappointing.",Support Delay
+TXT_00280,"Overall, excellent core functionality that helped our team finish reports faster with better accuracy; keep expanding this.",Feature Value
+TXT_00426,"Overall, the smart alerts and progress trackers made managing goals effortless and rewarding; would happily recommend it.",Feature Value
+TXT_01604,the automated savings dashboard and weekly insights are super helpful and saved me time; keep expanding this.,Feature Value
+TXT_02501,transparent pricing is missing and surprise wallet deductions hurt user confidence; please show full fees upfront.,Hidden Fee Anxiety
+TXT_01456,"Honestly, transparent pricing is missing and surprise wallet deductions hurt user confidence; very frustrating experience.",Hidden Fee Anxiety
+TXT_01801,"During my first week, offline mode is unreliable and slow server latency disrupted our field survey submissions; also briefly noticed onboarding issues — very disruptive in the field.",Network Latency
+TXT_00793,"During my first week, new users struggle with the cluttered onboarding checklist and vague step prompts; almost gave up early.",Onboarding Confusion
+TXT_01892,"Overall, excellent core functionality that helped our team finish reports faster with better accuracy; great job by the product team.",Feature Value
+TXT_01078,"During my first week, data privacy concerns and skepticism about reliability keep me from adopting fully; hard to recommend right now.",Trust Deficit
+TXT_01442,"From our field visit, transparent pricing is missing and surprise wallet deductions hurt user confidence; very frustrating experience.",Hidden Fee Anxiety
+TXT_02238,"Honestly, I could not figure out which button submits the profile form during initial setup; needs simpler step-by-step guidance.",Onboarding Confusion
+TXT_00924,data privacy concerns and skepticism about reliability keep me from adopting fully; still cautious.,Trust Deficit
+TXT_02950,"From our field visit, my unresolved escalation sat in the support queue for a week without any status update; please improve ticket SLAs.",Support Delay
+TXT_02643,"Overall, poor connectivity and heavy screen buffering forced me to retry the same action four times; please optimize for low bandwidth.",Network Latency
+TXT_02215,"To be direct, customer support took three days to reply to my ticket and never resolved the issue; please improve ticket SLAs.",Support Delay
+TXT_00916,reaching a human agent on the helpline was painful with endless wait times and canned replies; please improve ticket SLAs.,Support Delay
+TXT_01523,"From our field visit, slow response times from the helpdesk left our beneficiaries blocked during enrollment; please improve ticket SLAs.",Support Delay
+TXT_00884,"To be direct, without stronger credibility signals and fraud protection I fear misusing my savings; better security transparency would help.",Trust Deficit
+TXT_01479,"Honestly, people in our community worry about scams privacy leaks and whether their deposits are safe; hard to recommend right now.",Trust Deficit
+TXT_01192,"During my first week, too many verification screens and unclear instructions made registration frustrating; needs simpler step-by-step guidance.",Onboarding Confusion
+TXT_02693,customer support took three days to reply to my ticket and never resolved the issue; please improve ticket SLAs.,Support Delay
+TXT_00081,"Honestly, pages took forever to load during peak hours causing failed uploads and dropped sessions; please optimize for low bandwidth.",Network Latency
+TXT_00919,"To be direct, the onboarding tutorial was confusing and I got lost trying to complete account setup steps; needs simpler step-by-step guidance.",Onboarding Confusion
+TXT_02541,I do not fully trust sharing my national ID and personal data with the app yet; better security transparency would help.,Trust Deficit
+TXT_02554,"Overall, customer support took three days to reply to my ticket and never resolved the issue; please improve ticket SLAs.",Support Delay
+TXT_01105,I worried about hidden fees and surprise transaction charges deducted from my balance; please show full fees upfront.,Hidden Fee Anxiety
+TXT_00876,"From our field visit, customer support took three days to reply to my ticket and never resolved the issue; also briefly noticed feature issues — urgent issues need faster follow-up.",Support Delay
+TXT_01780,"During my first week, I do not fully trust sharing my national ID and personal data with the app yet; better security transparency would help.",Trust Deficit
+TXT_00257,"During my first week, really love the practical analytics tools because they deliver clear everyday value; also briefly noticed hidden issues — keep expanding this.",Feature Value
+TXT_00172,"To be direct, security assurances were weak so I hesitated to verify my identity or link my account; still cautious.",Trust Deficit
+TXT_01654,transparent pricing is missing and surprise wallet deductions hurt user confidence; please show full fees upfront.,Hidden Fee Anxiety
+TXT_01548,"To be direct, excellent core functionality that helped our team finish reports faster with better accuracy; keep expanding this.",Feature Value
+TXT_00905,"Honestly, slow response times from the helpdesk left our beneficiaries blocked during enrollment; also briefly noticed feature issues — please improve ticket SLAs.",Support Delay
+TXT_02183,"To be direct, the summary reports are intuitive useful and definitely worth continuing to use; also briefly noticed hidden issues — would happily recommend it.",Feature Value
+TXT_02887,"During my first week, transparent pricing is missing and surprise wallet deductions hurt user confidence; please show full fees upfront.",Hidden Fee Anxiety
+TXT_01065,I could not figure out which button submits the profile form during initial setup; please streamline setup.,Onboarding Confusion
+TXT_00679,"When I tried using the platform, transparent pricing is missing and surprise wallet deductions hurt user confidence; it made me cancel.",Hidden Fee Anxiety
+TXT_00734,"From our field visit, too many verification screens and unclear instructions made registration frustrating; needs simpler step-by-step guidance.",Onboarding Confusion
+TXT_02861,"From our field visit, people in our community worry about scams privacy leaks and whether their deposits are safe; still cautious.",Trust Deficit
+TXT_02724,"Honestly, without stronger credibility signals and fraud protection I fear misusing my savings; hard to recommend right now.",Trust Deficit
+TXT_01882,"Honestly, offline mode is unreliable and slow server latency disrupted our field survey submissions; please optimize for low bandwidth.",Network Latency
+TXT_00902,"Overall, I could not figure out which button submits the profile form during initial setup; almost gave up early.",Onboarding Confusion
+TXT_00556,"Overall, the onboarding tutorial was confusing and I got lost trying to complete account setup steps; please streamline setup.",Onboarding Confusion
+TXT_01095,"Overall, the mobile app froze repeatedly on slow 3G connections and timed out before saving; please optimize for low bandwidth.",Network Latency
+TXT_01665,chat support dropped my complaint twice and delayed resolution far too long; please improve ticket SLAs.,Support Delay
+TXT_02532,"During my first week, constant loading spinners and connection timeout errors broke my workflow on mobile; needs faster caching.",Network Latency
+TXT_00342,slow response times from the helpdesk left our beneficiaries blocked during enrollment; please improve ticket SLAs.,Support Delay
+TXT_02792,the pricing breakdown was unclear and unexpected service fees made me hesitate before confirming; it made me cancel.,Hidden Fee Anxiety
+TXT_00565,"When I tried using the platform, offline mode is unreliable and slow server latency disrupted our field survey submissions; please optimize for low bandwidth.",Network Latency
+TXT_00011,"Overall, too many verification screens and unclear instructions made registration frustrating; almost gave up early.",Onboarding Confusion
+TXT_01502,"To be direct, customer support took three days to reply to my ticket and never resolved the issue; please improve ticket SLAs.",Support Delay
+TXT_01246,"To be direct, new users struggle with the cluttered onboarding checklist and vague step prompts; please streamline setup.",Onboarding Confusion
+TXT_00729,"Honestly, people in our community worry about scams privacy leaks and whether their deposits are safe; hard to recommend right now.",Trust Deficit
+TXT_00361,"During my first week, my unresolved escalation sat in the support queue for a week without any status update; please improve ticket SLAs.",Support Delay
+TXT_00775,"From our field visit, the pricing breakdown was unclear and unexpected service fees made me hesitate before confirming; also briefly noticed network issues — please show full fees upfront.",Hidden Fee Anxiety
+TXT_00389,"To be direct, I worried about hidden fees and surprise transaction charges deducted from my balance; very frustrating experience.",Hidden Fee Anxiety
+TXT_00732,"To be direct, the pricing breakdown was unclear and unexpected service fees made me hesitate before confirming; also briefly noticed feature issues — very frustrating experience.",Hidden Fee Anxiety
+TXT_01265,"When I tried using the platform, poor connectivity and heavy screen buffering forced me to retry the same action four times; very disruptive in the field.",Network Latency
+TXT_00846,"During my first week, chat support dropped my complaint twice and delayed resolution far too long; please improve ticket SLAs.",Support Delay
+TXT_01916,new users struggle with the cluttered onboarding checklist and vague step prompts; needs simpler step-by-step guidance.,Onboarding Confusion
+TXT_00752,"Overall, the onboarding tutorial was confusing and I got lost trying to complete account setup steps; almost gave up early.",Onboarding Confusion
+TXT_02622,"During my first week, customer support took three days to reply to my ticket and never resolved the issue; very disappointing.",Support Delay
+TXT_00157,"Honestly, I could not figure out which button submits the profile form during initial setup; almost gave up early.",Onboarding Confusion
+TXT_00268,"Honestly, I worried about hidden fees and surprise transaction charges deducted from my balance; very frustrating experience.",Hidden Fee Anxiety
+TXT_02545,"Overall, without stronger credibility signals and fraud protection I fear misusing my savings; hard to recommend right now.",Trust Deficit
+TXT_02363,"When I tried using the platform, data privacy concerns and skepticism about reliability keep me from adopting fully; better security transparency would help.",Trust Deficit
+TXT_02461,"During my first week, chat support dropped my complaint twice and delayed resolution far too long; urgent issues need faster follow-up.",Support Delay
+TXT_02464,"From our field visit, constant loading spinners and connection timeout errors broke my workflow on mobile; very disruptive in the field.",Network Latency
+TXT_00562,"During my first week, new users struggle with the cluttered onboarding checklist and vague step prompts; almost gave up early.",Onboarding Confusion
+TXT_02458,"Overall, transparent pricing is missing and surprise wallet deductions hurt user confidence; please show full fees upfront.",Hidden Fee Anxiety
+TXT_00940,"To be direct, transparent pricing is missing and surprise wallet deductions hurt user confidence; it made me cancel.",Hidden Fee Anxiety
+TXT_00303,"To be direct, I do not fully trust sharing my national ID and personal data with the app yet; better security transparency would help.",Trust Deficit
+TXT_02843,"Overall, I do not fully trust sharing my national ID and personal data with the app yet; also briefly noticed hidden issues — still cautious.",Trust Deficit
+TXT_01872,"Honestly, without stronger credibility signals and fraud protection I fear misusing my savings; hard to recommend right now.",Trust Deficit
+TXT_00914,"Honestly, chat support dropped my complaint twice and delayed resolution far too long; very disappointing.",Support Delay
+TXT_02814,"During my first week, extra commission charges appeared at checkout without warning and felt like a trap; very frustrating experience.",Hidden Fee Anxiety
+TXT_00850,"During my first week, slow response times from the helpdesk left our beneficiaries blocked during enrollment; please improve ticket SLAs.",Support Delay
+TXT_02389,"When I tried using the platform, really love the practical analytics tools because they deliver clear everyday value; would happily recommend it.",Feature Value
+TXT_01813,"Overall, the smart alerts and progress trackers made managing goals effortless and rewarding; also briefly noticed trust issues — great job by the product team.",Feature Value
+TXT_02378,"When I tried using the platform, the mobile app froze repeatedly on slow 3G connections and timed out before saving; very disruptive in the field.",Network Latency
+TXT_01689,"When I tried using the platform, the mobile app froze repeatedly on slow 3G connections and timed out before saving; needs faster caching.",Network Latency
+TXT_02263,"Honestly, I do not fully trust sharing my national ID and personal data with the app yet; better security transparency would help.",Trust Deficit
+TXT_01675,"From our field visit, the automated savings dashboard and weekly insights are super helpful and saved me time; also briefly noticed trust issues — great job by the product team.",Feature Value
+TXT_00958,"When I tried using the platform, I do not fully trust sharing my national ID and personal data with the app yet; better security transparency would help.",Trust Deficit
+TXT_01295,"When I tried using the platform, the onboarding tutorial was confusing and I got lost trying to complete account setup steps; almost gave up early.",Onboarding Confusion
+TXT_02626,"Overall, I do not fully trust sharing my national ID and personal data with the app yet; better security transparency would help.",Trust Deficit
+TXT_01446,"Overall, poor connectivity and heavy screen buffering forced me to retry the same action four times; needs faster caching.",Network Latency
+TXT_00144,"To be direct, pages took forever to load during peak hours causing failed uploads and dropped sessions; needs faster caching.",Network Latency
+TXT_01820,offline mode is unreliable and slow server latency disrupted our field survey submissions; needs faster caching.,Network Latency
+TXT_00052,"To be direct, transparent pricing is missing and surprise wallet deductions hurt user confidence; also briefly noticed support issues — it made me cancel.",Hidden Fee Anxiety
+TXT_02102,"Honestly, I worried about hidden fees and surprise transaction charges deducted from my balance; please show full fees upfront.",Hidden Fee Anxiety
+TXT_00442,transparent pricing is missing and surprise wallet deductions hurt user confidence; also briefly noticed support issues — please show full fees upfront.,Hidden Fee Anxiety
+TXT_01843,"From our field visit, transparent pricing is missing and surprise wallet deductions hurt user confidence; also briefly noticed network issues — very frustrating experience.",Hidden Fee Anxiety
+TXT_00031,the smart alerts and progress trackers made managing goals effortless and rewarding; keep expanding this.,Feature Value
+TXT_02778,without stronger credibility signals and fraud protection I fear misusing my savings; better security transparency would help.,Trust Deficit
+TXT_00305,the automated savings dashboard and weekly insights are super helpful and saved me time; would happily recommend it.,Feature Value
+TXT_00473,"From our field visit, transparent pricing is missing and surprise wallet deductions hurt user confidence; very frustrating experience.",Hidden Fee Anxiety
+TXT_01738,"Overall, too many verification screens and unclear instructions made registration frustrating; needs simpler step-by-step guidance.",Onboarding Confusion
+TXT_02808,the summary reports are intuitive useful and definitely worth continuing to use; keep expanding this.,Feature Value
+TXT_00604,"During my first week, the summary reports are intuitive useful and definitely worth continuing to use; would happily recommend it.",Feature Value
+TXT_00901,"When I tried using the platform, security assurances were weak so I hesitated to verify my identity or link my account; better security transparency would help.",Trust Deficit
+TXT_02579,"Honestly, extra commission charges appeared at checkout without warning and felt like a trap; please show full fees upfront.",Hidden Fee Anxiety
+TXT_02408,"During my first week, I could not figure out which button submits the profile form during initial setup; almost gave up early.",Onboarding Confusion
+TXT_02870,I stopped midway because I could not tell what total fees or interest penalties would apply; very frustrating experience.,Hidden Fee Anxiety
+TXT_02556,constant loading spinners and connection timeout errors broke my workflow on mobile; very disruptive in the field.,Network Latency
+TXT_02255,"From our field visit, customer support took three days to reply to my ticket and never resolved the issue; very disappointing.",Support Delay
+TXT_02734,"During my first week, too many verification screens and unclear instructions made registration frustrating; please streamline setup.",Onboarding Confusion
+TXT_02964,"Honestly, poor connectivity and heavy screen buffering forced me to retry the same action four times; very disruptive in the field.",Network Latency
+TXT_00977,"Honestly, without stronger credibility signals and fraud protection I fear misusing my savings; also briefly noticed onboarding issues — hard to recommend right now.",Trust Deficit
+TXT_00879,"During my first week, the mobile app froze repeatedly on slow 3G connections and timed out before saving; please optimize for low bandwidth.",Network Latency
+TXT_00887,"During my first week, too many verification screens and unclear instructions made registration frustrating; almost gave up early.",Onboarding Confusion
+TXT_01227,"During my first week, security assurances were weak so I hesitated to verify my identity or link my account; also briefly noticed network issues — better security transparency would help.",Trust Deficit
+TXT_00483,"During my first week, constant loading spinners and connection timeout errors broke my workflow on mobile; needs faster caching.",Network Latency
+TXT_00573,"During my first week, data privacy concerns and skepticism about reliability keep me from adopting fully; better security transparency would help.",Trust Deficit
+TXT_01450,"To be direct, too many verification screens and unclear instructions made registration frustrating; please streamline setup.",Onboarding Confusion
+TXT_01508,"To be direct, people in our community worry about scams privacy leaks and whether their deposits are safe; better security transparency would help.",Trust Deficit
+TXT_01028,"Honestly, new users struggle with the cluttered onboarding checklist and vague step prompts; please streamline setup.",Onboarding Confusion
+TXT_02765,"To be direct, extra commission charges appeared at checkout without warning and felt like a trap; please show full fees upfront.",Hidden Fee Anxiety
+TXT_02195,"To be direct, offline mode is unreliable and slow server latency disrupted our field survey submissions; also briefly noticed hidden issues — needs faster caching.",Network Latency
+TXT_00484,"From our field visit, too many verification screens and unclear instructions made registration frustrating; please streamline setup.",Onboarding Confusion
+TXT_02208,"From our field visit, without stronger credibility signals and fraud protection I fear misusing my savings; still cautious.",Trust Deficit
+TXT_00430,"When I tried using the platform, excellent core functionality that helped our team finish reports faster with better accuracy; great job by the product team.",Feature Value
+TXT_01984,"To be direct, the onboarding tutorial was confusing and I got lost trying to complete account setup steps; please streamline setup.",Onboarding Confusion
+TXT_01297,"Honestly, transparent pricing is missing and surprise wallet deductions hurt user confidence; it made me cancel.",Hidden Fee Anxiety
+TXT_02491,"When I tried using the platform, slow response times from the helpdesk left our beneficiaries blocked during enrollment; very disappointing.",Support Delay
+TXT_01851,"From our field visit, the onboarding tutorial was confusing and I got lost trying to complete account setup steps; almost gave up early.",Onboarding Confusion
+TXT_00952,"Overall, I could not figure out which button submits the profile form during initial setup; needs simpler step-by-step guidance.",Onboarding Confusion
+TXT_02878,"During my first week, the onboarding tutorial was confusing and I got lost trying to complete account setup steps; needs simpler step-by-step guidance.",Onboarding Confusion
+TXT_02741,"From our field visit, the pricing breakdown was unclear and unexpected service fees made me hesitate before confirming; it made me cancel.",Hidden Fee Anxiety
+TXT_01875,"Honestly, customer support took three days to reply to my ticket and never resolved the issue; please improve ticket SLAs.",Support Delay
+TXT_00108,"From our field visit, first-time navigation felt overwhelming with too many tabs and missing setup guidance; please streamline setup.",Onboarding Confusion
+TXT_01817,"Honestly, excellent core functionality that helped our team finish reports faster with better accuracy; great job by the product team.",Feature Value
+TXT_02455,"When I tried using the platform, offline mode is unreliable and slow server latency disrupted our field survey submissions; also briefly noticed onboarding issues — very disruptive in the field.",Network Latency
+TXT_02103,"Honestly, excellent core functionality that helped our team finish reports faster with better accuracy; would happily recommend it.",Feature Value
+TXT_01206,extra commission charges appeared at checkout without warning and felt like a trap; please show full fees upfront.,Hidden Fee Anxiety
+TXT_02897,slow response times from the helpdesk left our beneficiaries blocked during enrollment; very disappointing.,Support Delay
+TXT_00932,"When I tried using the platform, I could not figure out which button submits the profile form during initial setup; needs simpler step-by-step guidance.",Onboarding Confusion
+TXT_01021,"To be direct, my unresolved escalation sat in the support queue for a week without any status update; urgent issues need faster follow-up.",Support Delay
+TXT_01974,"Honestly, the onboarding tutorial was confusing and I got lost trying to complete account setup steps; please streamline setup.",Onboarding Confusion
+TXT_01112,"Overall, I do not fully trust sharing my national ID and personal data with the app yet; better security transparency would help.",Trust Deficit
+TXT_00674,"To be direct, excellent core functionality that helped our team finish reports faster with better accuracy; great job by the product team.",Feature Value
+TXT_00351,"To be direct, the mobile app froze repeatedly on slow 3G connections and timed out before saving; very disruptive in the field.",Network Latency
+TXT_02820,"Overall, my unresolved escalation sat in the support queue for a week without any status update; urgent issues need faster follow-up.",Support Delay
+TXT_01500,"From our field visit, constant loading spinners and connection timeout errors broke my workflow on mobile; please optimize for low bandwidth.",Network Latency
+TXT_01592,"When I tried using the platform, I worried about hidden fees and surprise transaction charges deducted from my balance; it made me cancel.",Hidden Fee Anxiety
+TXT_00267,"Overall, new users struggle with the cluttered onboarding checklist and vague step prompts; almost gave up early.",Onboarding Confusion
+TXT_01055,"Honestly, I could not figure out which button submits the profile form during initial setup; almost gave up early.",Onboarding Confusion
+TXT_02387,"To be direct, customer support took three days to reply to my ticket and never resolved the issue; urgent issues need faster follow-up.",Support Delay
+TXT_01920,"During my first week, chat support dropped my complaint twice and delayed resolution far too long; very disappointing.",Support Delay
+TXT_00078,"From our field visit, offline mode is unreliable and slow server latency disrupted our field survey submissions; also briefly noticed feature issues — needs faster caching.",Network Latency
+TXT_00058,"Honestly, offline mode is unreliable and slow server latency disrupted our field survey submissions; also briefly noticed hidden issues — needs faster caching.",Network Latency
+TXT_01835,"Honestly, too many verification screens and unclear instructions made registration frustrating; please streamline setup.",Onboarding Confusion
+TXT_00048,"When I tried using the platform, the onboarding tutorial was confusing and I got lost trying to complete account setup steps; almost gave up early.",Onboarding Confusion
+TXT_00368,"Honestly, offline mode is unreliable and slow server latency disrupted our field survey submissions; very disruptive in the field.",Network Latency
+TXT_02083,"When I tried using the platform, poor connectivity and heavy screen buffering forced me to retry the same action four times; very disruptive in the field.",Network Latency
+TXT_01520,"Overall, the pricing breakdown was unclear and unexpected service fees made me hesitate before confirming; also briefly noticed feature issues — please show full fees upfront.",Hidden Fee Anxiety
+TXT_01526,"From our field visit, transparent pricing is missing and surprise wallet deductions hurt user confidence; very frustrating experience.",Hidden Fee Anxiety
+TXT_00212,"During my first week, pages took forever to load during peak hours causing failed uploads and dropped sessions; please optimize for low bandwidth.",Network Latency
+TXT_00066,"When I tried using the platform, constant loading spinners and connection timeout errors broke my workflow on mobile; needs faster caching.",Network Latency
+TXT_00077,"Honestly, too many verification screens and unclear instructions made registration frustrating; almost gave up early.",Onboarding Confusion
+TXT_00528,"From our field visit, my unresolved escalation sat in the support queue for a week without any status update; urgent issues need faster follow-up.",Support Delay
+TXT_01816,"From our field visit, data privacy concerns and skepticism about reliability keep me from adopting fully; still cautious.",Trust Deficit
+TXT_01741,"During my first week, the onboarding tutorial was confusing and I got lost trying to complete account setup steps; also briefly noticed network issues — needs simpler step-by-step guidance.",Onboarding Confusion
+TXT_02424,"During my first week, I stopped midway because I could not tell what total fees or interest penalties would apply; very frustrating experience.",Hidden Fee Anxiety
+TXT_01020,"From our field visit, security assurances were weak so I hesitated to verify my identity or link my account; still cautious.",Trust Deficit
+TXT_02242,"To be direct, I worried about hidden fees and surprise transaction charges deducted from my balance; please show full fees upfront.",Hidden Fee Anxiety
+TXT_02063,"From our field visit, data privacy concerns and skepticism about reliability keep me from adopting fully; better security transparency would help.",Trust Deficit
+TXT_02034,"During my first week, data privacy concerns and skepticism about reliability keep me from adopting fully; still cautious.",Trust Deficit
+TXT_02929,"Honestly, the onboarding tutorial was confusing and I got lost trying to complete account setup steps; almost gave up early.",Onboarding Confusion
+TXT_01160,the smart alerts and progress trackers made managing goals effortless and rewarding; would happily recommend it.,Feature Value
+TXT_00923,"During my first week, the mobile app froze repeatedly on slow 3G connections and timed out before saving; needs faster caching.",Network Latency
+TXT_01779,"During my first week, too many verification screens and unclear instructions made registration frustrating; please streamline setup.",Onboarding Confusion
+TXT_00890,"To be direct, constant loading spinners and connection timeout errors broke my workflow on mobile; please optimize for low bandwidth.",Network Latency
+TXT_02832,"During my first week, without stronger credibility signals and fraud protection I fear misusing my savings; better security transparency would help.",Trust Deficit
+TXT_00356,without stronger credibility signals and fraud protection I fear misusing my savings; still cautious.,Trust Deficit
+TXT_01795,"From our field visit, my unresolved escalation sat in the support queue for a week without any status update; very disappointing.",Support Delay
+TXT_01157,"When I tried using the platform, I worried about hidden fees and surprise transaction charges deducted from my balance; very frustrating experience.",Hidden Fee Anxiety
+TXT_02151,poor connectivity and heavy screen buffering forced me to retry the same action four times; please optimize for low bandwidth.,Network Latency
+TXT_00736,"Honestly, pages took forever to load during peak hours causing failed uploads and dropped sessions; very disruptive in the field.",Network Latency
+TXT_01764,"To be direct, extra commission charges appeared at checkout without warning and felt like a trap; also briefly noticed onboarding issues — very frustrating experience.",Hidden Fee Anxiety
+TXT_01083,"From our field visit, reaching a human agent on the helpline was painful with endless wait times and canned replies; also briefly noticed network issues — very disappointing.",Support Delay
+TXT_01919,"To be direct, the mobile app froze repeatedly on slow 3G connections and timed out before saving; also briefly noticed feature issues — needs faster caching.",Network Latency
+TXT_00755,"From our field visit, the mobile app froze repeatedly on slow 3G connections and timed out before saving; needs faster caching.",Network Latency
+TXT_00272,"When I tried using the platform, I worried about hidden fees and surprise transaction charges deducted from my balance; it made me cancel.",Hidden Fee Anxiety
+TXT_01267,"When I tried using the platform, the pricing breakdown was unclear and unexpected service fees made me hesitate before confirming; please show full fees upfront.",Hidden Fee Anxiety
+TXT_01378,"During my first week, reaching a human agent on the helpline was painful with endless wait times and canned replies; please improve ticket SLAs.",Support Delay
+TXT_00341,"During my first week, I stopped midway because I could not tell what total fees or interest penalties would apply; also briefly noticed trust issues — it made me cancel.",Hidden Fee Anxiety
+TXT_00532,the automated savings dashboard and weekly insights are super helpful and saved me time; great job by the product team.,Feature Value
+TXT_01750,without stronger credibility signals and fraud protection I fear misusing my savings; hard to recommend right now.,Trust Deficit
+TXT_00170,"From our field visit, chat support dropped my complaint twice and delayed resolution far too long; please improve ticket SLAs.",Support Delay
+TXT_02290,"From our field visit, first-time navigation felt overwhelming with too many tabs and missing setup guidance; needs simpler step-by-step guidance.",Onboarding Confusion
+TXT_01505,"When I tried using the platform, the automated savings dashboard and weekly insights are super helpful and saved me time; would happily recommend it.",Feature Value
+TXT_02254,"From our field visit, poor connectivity and heavy screen buffering forced me to retry the same action four times; please optimize for low bandwidth.",Network Latency
+TXT_02795,"Honestly, excellent core functionality that helped our team finish reports faster with better accuracy; keep expanding this.",Feature Value
+TXT_01719,"From our field visit, constant loading spinners and connection timeout errors broke my workflow on mobile; very disruptive in the field.",Network Latency
+TXT_01317,"During my first week, pages took forever to load during peak hours causing failed uploads and dropped sessions; needs faster caching.",Network Latency
+TXT_01501,"Honestly, the mobile app froze repeatedly on slow 3G connections and timed out before saving; please optimize for low bandwidth.",Network Latency
+TXT_00331,"When I tried using the platform, the smart alerts and progress trackers made managing goals effortless and rewarding; keep expanding this.",Feature Value
+TXT_02703,too many verification screens and unclear instructions made registration frustrating; almost gave up early.,Onboarding Confusion
+TXT_01898,"Overall, first-time navigation felt overwhelming with too many tabs and missing setup guidance; please streamline setup.",Onboarding Confusion
+TXT_01171,"To be direct, the onboarding tutorial was confusing and I got lost trying to complete account setup steps; please streamline setup.",Onboarding Confusion
+TXT_00407,"Honestly, new users struggle with the cluttered onboarding checklist and vague step prompts; please streamline setup.",Onboarding Confusion
+TXT_02662,"To be direct, I could not figure out which button submits the profile form during initial setup; needs simpler step-by-step guidance.",Onboarding Confusion
+TXT_02735,"During my first week, the onboarding tutorial was confusing and I got lost trying to complete account setup steps; needs simpler step-by-step guidance.",Onboarding Confusion
+TXT_02381,"When I tried using the platform, really love the practical analytics tools because they deliver clear everyday value; also briefly noticed hidden issues — would happily recommend it.",Feature Value
+TXT_00989,"When I tried using the platform, first-time navigation felt overwhelming with too many tabs and missing setup guidance; needs simpler step-by-step guidance.",Onboarding Confusion
+TXT_00306,"When I tried using the platform, data privacy concerns and skepticism about reliability keep me from adopting fully; hard to recommend right now.",Trust Deficit
+TXT_02134,"When I tried using the platform, slow response times from the helpdesk left our beneficiaries blocked during enrollment; please improve ticket SLAs.",Support Delay
+TXT_00435,"During my first week, extra commission charges appeared at checkout without warning and felt like a trap; very frustrating experience.",Hidden Fee Anxiety
+TXT_01546,"From our field visit, the onboarding tutorial was confusing and I got lost trying to complete account setup steps; almost gave up early.",Onboarding Confusion
+TXT_00264,"Honestly, the pricing breakdown was unclear and unexpected service fees made me hesitate before confirming; it made me cancel.",Hidden Fee Anxiety
+TXT_00695,"To be direct, reaching a human agent on the helpline was painful with endless wait times and canned replies; also briefly noticed hidden issues — urgent issues need faster follow-up.",Support Delay
+TXT_00118,"Overall, excellent core functionality that helped our team finish reports faster with better accuracy; great job by the product team.",Feature Value
+TXT_01547,"Honestly, first-time navigation felt overwhelming with too many tabs and missing setup guidance; please streamline setup.",Onboarding Confusion
+TXT_00512,"During my first week, the summary reports are intuitive useful and definitely worth continuing to use; would happily recommend it.",Feature Value

@@ -1,0 +1,8 @@
+numpy>=2.0.0
+pandas>=2.2.0
+scipy>=1.14.0
+scikit-learn>=1.5.0
+plotly>=5.24.0
+matplotlib>=3.8
+# Optional CPU embedding backend (pipeline works out-of-the-box without it):
+# sentence-transformers>=3.0.0
