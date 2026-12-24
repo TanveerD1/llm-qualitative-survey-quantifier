@@ -1,6 +1,8 @@
 # LLM Qualitative Survey Quantifier
 
-> **Live Interactive Dashboard:** [https://tanveerd1.github.io/llm-qualitative-survey-quantifier/](https://tanveerd1.github.io/llm-qualitative-survey-quantifier/) · **Repository:** [github.com/TanveerD1/llm-qualitative-survey-quantifier](https://github.com/TanveerD1/llm-qualitative-survey-quantifier)
+[![Launch Live Interactive Dashboard](https://img.shields.io/badge/Live_Dashboard-Launch_Interactive-0284C7?style=for-the-badge)](https://tanveerd1.github.io/llm-qualitative-survey-quantifier/)
+
+**Portfolio Hub:** [tanveerd1.github.io](https://tanveerd1.github.io/) · **Flagship SaaS:** [BehaviorOS](https://github.com/TanveerD1/behavior-os-engine) · **Source:** [github.com/TanveerD1/llm-qualitative-survey-quantifier](https://github.com/TanveerD1/llm-qualitative-survey-quantifier)
 
 **Automated Open-Ended Text Coding, Cohen's Kappa Inter-Rater Validation, and Regression-Ready Behavioral Barrier Export for UX, CX, and M&E Research Teams**
 
